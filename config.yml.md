@@ -67,9 +67,72 @@ elevator:
 * **max**: Distância máxima entre 2 elevadores.
 * **min**: Distância mínima entre 2 elevadores.
 
+## money
+```yml
+money:
+  start: 300.0
+  back: 1000.0
+  nick: 500000.0
+  singular: Eternia
+  plural: Eternias
+  blacklisted-baltop:
+  - yurinogueira
+```
+* **start**: Define o saldo que novos jogadores irão começar.
+* **back**: Define o custo do comando /back.
+* **nick**: Define o custo para alterar o nome com o /nick.
+* **singular**: O nome da moeda no singular.
+* **plural**: O nome da moeda no plural.
+* **blacklisted-baltop**: Lista de usuários que não irão aparecer no baltop.
+
+## bed
+```yml
+bed:
+  speed: 100
+  blacklisted-worlds:
+  - world_evento
+```
+* **speed**: O multiplicador de velocidade em que a noite irá pasasr.
+* **blacklisted-worlds**: Lista de mundos em que não é permitido pular a noite.
+
+## blocked-commands
+```yml
+blocked-commands:
+- /op
+- /deop
+- /stop
+```
+* **blocked-commands**: Lista de comandos a serem bloqueados dentro do jogo.
+
+## spawners
+```yml
+spawners:
+  color: 13
+  drop-in-inventory: true
+  drop-chance: 1.0
+  prevent-anvil: true
+  blacklisted-worlds:
+  - world_evento
+```
+* **color**: Define a cor do nome de cada spawner ao ser quebrado.
+* **drop-in-inventory**: Define se o spawner será dropado no chão ou no inventário.
+* **drop-chance**: Define a chance de dropar um spawner ao quebrar ele, exemplo: 0.5 = 50% de chance, 0.01 = 1% de chance.
+* **prevent-anvil**: Define se irá bloquear de alterar o nome dos spawners nas bigornas, não desative.
+* **blacklisted-worlds**: Lista de mundos onde não será possível dropar os spawners.
+
+## profile
+```yml
+profile:
+  custom-messages: []
+```
+* **custom-messages**: Define mensagens que irão aparecer ao usar o comando /profile com suporte a PAPI.
+
+## strings
+* **x**: Tradução para constantes do plugin. 
+
 # Configuração Padrão
 ```yml
-Caso precise de ajuda acesse https://github.com/EterniaServer/EterniaServer/wiki
+# Caso precise de ajuda acesse https://github.com/EterniaServer/EterniaServer/wiki
 module:
   bed: true
   block-reward: true
@@ -132,7 +195,7 @@ spawners:
 profile:
   custom-messages: []
 strings:
-  baltop: '&8[&2Magnata&8]'
+  baltop: §8[§2Magnata§8]
   afk: §9 AFK
   godmode: §9 AFK
   gm:
@@ -161,4 +224,5 @@ strings:
     local: Local
     global: Global
     staff: Staff
+
 ```
