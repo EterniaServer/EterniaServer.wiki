@@ -1,7 +1,6 @@
 # Como configurar
-
 > No fim da página se encontra a cópia padrão das configurações.
-
+***
 ## module
 ```yml
 module:
@@ -22,6 +21,7 @@ module:
   schedule: true # Sistema de agendamento de tarefas.
 ```
 Os modulos são as funções do plugin, você pode desabilitar partes que não queira utilizar.
+***
 ## sql
 ```yml
 sql:
@@ -31,6 +31,7 @@ sql:
   table-locations: es_locations
 ```
 Define qual será o nome de cada tabela do plugin.
+***
 ## server
 ```yml
 server:
@@ -53,7 +54,7 @@ Já aqui começamos a entrar em um local perigoso.
 * **cooldown**: Tempo em segundos de espera entre certas ações como os teleportes.
 * **pvp-time**: Tempo em segundos em que o jogador irá permanecer em combate após ter causado dano a outro jogador.
 * **clear-range**: A distância em chunks na qual o sistema de limpar mobs deve procurar por mobs, não coloque algo muito grande.
-
+***
 ## elevator
 ```yml
 elevator:
@@ -65,7 +66,7 @@ elevator:
 * **block**: Lista de blocos a qual irão servir como elevador.
 * **max**: Distância máxima entre 2 elevadores.
 * **min**: Distância mínima entre 2 elevadores.
-
+***
 ## money
 ```yml
 money:
@@ -83,7 +84,7 @@ money:
 * **singular**: O nome da moeda no singular.
 * **plural**: O nome da moeda no plural.
 * **blacklisted-baltop**: Lista de usuários que não irão aparecer no baltop.
-
+***
 ## bed
 ```yml
 bed:
@@ -93,7 +94,7 @@ bed:
 ```
 * **speed**: O multiplicador de velocidade em que a noite irá pasasr.
 * **blacklisted-worlds**: Lista de mundos em que não é permitido pular a noite.
-
+***
 ## blocked-commands
 ```yml
 blocked-commands:
@@ -102,7 +103,7 @@ blocked-commands:
 - /stop
 ```
 * **blocked-commands**: Lista de comandos a serem bloqueados dentro do jogo.
-
+***
 ## spawners
 ```yml
 spawners:
@@ -118,17 +119,17 @@ spawners:
 * **drop-chance**: Define a chance de dropar um spawner ao quebrar ele, exemplo: 0.5 = 50% de chance, 0.01 = 1% de chance.
 * **prevent-anvil**: Define se irá bloquear de alterar o nome dos spawners nas bigornas, não desative.
 * **blacklisted-worlds**: Lista de mundos onde não será possível dropar os spawners.
-
+***
 ## profile
 ```yml
 profile:
   custom-messages: []
 ```
 * **custom-messages**: Define mensagens que irão aparecer ao usar o comando /profile com suporte a PAPI.
-
+***
 ## strings
 * **x**: Tradução para constantes do plugin. 
-
+***
 # Configuração Padrão
 ```yml
 # Caso precise de ajuda acesse https://github.com/EterniaServer/EterniaServer/wiki
