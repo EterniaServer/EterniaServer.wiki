@@ -1,7 +1,6 @@
 # Como configurar
 
 > No fim do arquivo se encontra a cópia padrão das configurações.
-# Modulos
 
 ## module
 ```yml
