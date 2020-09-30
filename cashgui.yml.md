@@ -2,7 +2,7 @@
 > No fim da página se encontra a cópia padrão das configurações.
 ***
 ## menu
-```
+```yml
 menu:
   size: 27
   '10':
