@@ -4,3 +4,4 @@
 
 * **[config.yml](https://github.com/EterniaServer/EterniaServer/wiki/config.yml)**: Ajuda para a configuração padrão do plugin.
 * **[blocks.yml](https://github.com/EterniaServer/EterniaServer/wiki/blocks.yml)**: Ajuda para a configuração de 'block reward' do plugin.
+* **[chat.yml](https://github.com/EterniaServer/EterniaServer/wiki/chat.yml)**: Ajuda para a configuração do modulo de chat do plugin.
