@@ -64,8 +64,8 @@ elevator:
   min: 2
 ```
 * **block**: Lista de blocos a qual irão servir como elevador.
-* **max**: Distância máxima entre 2 elevadores.
-* **min**: Distância mínima entre 2 elevadores.
+* **max**: Distância máxima entre os blocos definidos como elevadores.
+* **min**: Distância mínima entre os blocos definidos como elevadores.
 ***
 ## money
 ```yml
