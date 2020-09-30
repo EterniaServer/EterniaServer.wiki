@@ -24,7 +24,7 @@ placeholders:
     suggest-command: ''
     priority: 55
 ```
-### Você pode criar quantas placeholders quiser e elas possuem suporte a PAPI.
+#### Você pode criar quantas placeholders quiser e elas possuem suporte a PAPI.
 * **perm**: Define a permissão que o usuário precisa ter para a placeholder ser exibida quando aquele jogador conversar no global.
 * **value**: É o texto que é exibido como placeholder.
 * **hover-text**: Define uma mensagem em json para quando o usuário passar o mouse em cima do texto.
