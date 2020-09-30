@@ -3,6 +3,7 @@
 ***
 ## kits
 ```yml
+kits:
   pa:
     delay: 300
     command:
