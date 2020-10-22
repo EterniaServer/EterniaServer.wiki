@@ -43,7 +43,8 @@ server:
   cooldown: 4
   pvp-time: 15
   clear-range: 1
-  prefix: '§8[§aE§9S§8]§7 '
+  blacklisted-fly-worlds:
+  - world_evento
 ```
 Já aqui começamos a entrar em um local perigoso.
 * **async-checks**: Define se o EterniaServer plugin irá rodar certas partes do código assincronamente, é extremamente raro a situação a qual irá valer apena desabilitar isso, somente caso seu servidor esteja rodando em somente 1 núcleo.
@@ -54,6 +55,7 @@ Já aqui começamos a entrar em um local perigoso.
 * **cooldown**: Tempo em segundos de espera entre certas ações como os teleportes.
 * **pvp-time**: Tempo em segundos em que o jogador irá permanecer em combate após ter causado dano a outro jogador.
 * **clear-range**: A distância em chunks na qual o sistema de limpar mobs deve procurar por mobs, não coloque algo muito grande.
+* **blacklisted-fly-worlds**: Mundos onde não será permitido voar.
 ***
 ## elevator
 ```yml
@@ -127,9 +129,6 @@ profile:
 ```
 * **custom-messages**: Define mensagens que irão aparecer ao usar o comando /profile com suporte a PAPI.
 ***
-## strings
-* **x**: Tradução para constantes do plugin. 
-***
 # Configuração Padrão
 ```yml
 # Caso precise de ajuda acesse https://github.com/EterniaServer/EterniaServer/wiki
@@ -194,35 +193,5 @@ spawners:
   - world_evento
 profile:
   custom-messages: []
-strings:
-  baltop: §8[§2Magnata§8]
-  afk: §9 AFK
-  godmode: §9 AFK
-  gm:
-    adventure: aventura
-    creative: criativo
-    spectator: espectador
-    survival: sobrevivência
-  cn:
-    black: Preto
-    darkblue: Azul Escuro
-    darkgreen: Verde Escuro
-    darkaqua: Ciano
-    darkred: Vermelho Escuro
-    darkpurple: Roxo
-    gold: Laranja
-    gray: Cinza
-    darkgray: Cinza Escuro
-    blue: Azul
-    green: Verde
-    aqua: Azul Claro
-    red: Vermelho
-    lightpurple: Rosa
-    yellow: Amarelo
-    white: Branco
-  ch:
-    local: Local
-    global: Global
-    staff: Staff
 
 ```
