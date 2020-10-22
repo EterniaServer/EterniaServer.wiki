@@ -1,3 +1,5 @@
+# Como configurar
+> No fim da página se encontra a cópia padrão das configurações.
 ## Como criar um comando
 ```yml
 commands:
