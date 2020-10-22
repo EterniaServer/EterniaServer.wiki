@@ -5,5 +5,7 @@
 
 [blocks.yml](blocks.yml)
 
+[cashgui.yml](cashgui.yml)
+
 [commands.yml](commands.yml)
 ### Locales
