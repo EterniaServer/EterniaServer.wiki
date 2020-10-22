@@ -10,4 +10,6 @@
 [chat.yml](chat.yml)
 
 [commands.yml](commands.yml)
+
+[kits.yml](kits.yml)
 ### Locales
