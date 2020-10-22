@@ -19,4 +19,4 @@
 ### Locales
 [constants.yml](constants.yml)
 
-[commands.yml](commands_locale.yml)
+[commands.yml](commands-locale.yml)
