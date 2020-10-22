@@ -18,3 +18,5 @@
 [schedule.yml](schedule.yml)
 ### Locales
 [constants.yml](constants.yml)
+
+[commands.yml](commands locale.yml)
