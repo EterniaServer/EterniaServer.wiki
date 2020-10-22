@@ -7,5 +7,7 @@
 
 [cashgui.yml](cashgui.yml)
 
+[chat.yml](chat.yml)
+
 [commands.yml](commands.yml)
 ### Locales
