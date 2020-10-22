@@ -12,4 +12,6 @@
 [commands.yml](commands.yml)
 
 [kits.yml](kits.yml)
+
+[rewards.yml](rewards.yml)
 ### Locales
