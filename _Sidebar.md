@@ -14,4 +14,6 @@
 [kits.yml](kits.yml)
 
 [rewards.yml](rewards.yml)
+
+[schedule.yml](schedule.yml)
 ### Locales
