@@ -1,5 +1,5 @@
 ### Início
-[Home](EterniaServer)
+[EterniaServer](Home)
 ### Configurações
 [config.yml](config.yml)
 ### Locales
