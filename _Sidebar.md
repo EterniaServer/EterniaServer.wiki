@@ -20,3 +20,5 @@
 [constants.yml](constants.yml)
 
 [commands.yml](commands-locale.yml)
+
+[messages.yml](messages.yml)
