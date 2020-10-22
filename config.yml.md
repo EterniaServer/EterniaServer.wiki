@@ -162,7 +162,8 @@ server:
   cooldown: 4
   pvp-time: 15
   clear-range: 1
-  prefix: '§8[§aE§9S§8]§7 '
+  blacklisted-fly-worlds:
+  - world_evento
 elevator:
   block:
   - IRON_BLOCK
@@ -185,7 +186,7 @@ blocked-commands:
 - /deop
 - /stop
 spawners:
-  color: 13
+  color: 14
   drop-in-inventory: true
   drop-chance: 1.0
   prevent-anvil: true
@@ -193,5 +194,4 @@ spawners:
   - world_evento
 profile:
   custom-messages: []
-
 ```
